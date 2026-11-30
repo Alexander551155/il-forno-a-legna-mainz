@@ -1,73 +1,66 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="de">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Kontakt & Reservierung – Il Forno a Legna Mainz</title>
-  <meta name="description" content="Kontakt & Reservierung für Il Forno a Legna – Holzofenpizzeria in der Mainzer Altstadt. 📞 06131 2113838 · Klarastraße 2, 55116 Mainz">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kontakt und Reservierung · Il Forno a Legna Mainz</title>
+  <meta name="description" content="Telefon, Öffnungszeiten und Anfahrt zu Il Forno a Legna in der Mainzer Altstadt.">
+  <link rel="icon" href="img/IMG_7108.jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&amp;family=DM+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script defer src="script.js"></script>
 </head>
-
 <body>
-  <!-- Header -->
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
   <header class="site-header">
-    <div class="container nav-container">
-      <a href="index.html" class="logo">Il Forno a Legna</a>
-      <nav id="mainNav" class="main-nav">
-        <a href="index.html">Start</a>
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Il Forno a Legna – Startseite">
+        <img src="img/IMG_7108.jpeg" alt="" width="58" height="36">
+        <span>Il Forno a Legna</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-controls="navigation" aria-expanded="false" hidden>Menü</button>
+      <nav class="navigation" id="navigation" aria-label="Hauptnavigation">
+        <a href="index.html#about">Über uns</a>
         <a href="menu.html">Speisekarte</a>
         <a href="gallery.html">Galerie</a>
-        <a href="contact.html" class="active">Kontakt</a>
+        <a href="contact.html" aria-current="page">Kontakt</a>
       </nav>
-      <button id="navToggle" class="nav-toggle" aria-label="Menü öffnen"><span></span><span></span><span></span></button>
+      <a class="button header-book" href="tel:+4961312113838">Tisch reservieren</a>
     </div>
   </header>
-
-  <!-- Contact Section -->
-  <section class="contact-page">
-    <div class="container contact-grid">
-      <div class="contact-info">
-        <h1>Kontakt & Reservierung</h1>
-        <p>Du möchtest einen Tisch reservieren oder Pizza zum Mitnehmen bestellen?  
-        Rufe uns einfach an oder komm spontan vorbei – wir freuen uns auf dich!</p>
-
-        <ul class="contact-list">
-          <li><strong>📞 Telefon:</strong> <a href="tel:+4961312113838">06131 2113838</a></li>
-          <li><strong>📍 Adresse:</strong> Klarastraße 2, 55116 Mainz</li>
-          <li><strong>📧 E-Mail:</strong> info@ilforno-mainz.de</li>
-          <li><strong>🕓 Öffnungszeiten:</strong> täglich 12:00 – 22:00 Uhr</li>
-        </ul>
-
-        <div class="buttons">
-          <a href="tel:+4961312113838" class="btn primary">Jetzt anrufen</a>
-          <a href="https://maps.app.goo.gl/4HTRiewYZNhDqkMj9" target="_blank" class="btn">Route in Google Maps</a>
+  <main id="main">
+    <div class="container subpage-title"><h1>Kontakt &amp; Reservierung</h1></div>
+    <section class="visit-section" id="contact">
+      <div class="container visit-grid">
+        <div>
+          <p class="eyebrow">Dein Besuch</p>
+          <h2>So findest du uns</h2>
+          <address>Klarastraße 2<br>55116 Mainz</address>
+          <div class="actions">
+            <a class="button" href="tel:+4961312113838">06131 2113838</a>
+            <a class="button outline" href="https://www.google.com/maps/search/?api=1&amp;query=Il+Forno+a+Legna+Klarastra%C3%9Fe+2+55116+Mainz">Route planen</a>
+          </div>
+          <p>Wir empfehlen eine Reservierung, besonders am Wochenende.</p>
+        </div>
+        <div id="hours">
+          <h3>Öffnungszeiten</h3>
+          <dl class="hours">
+          <div><dt>Montag bis Samstag</dt><dd>12:00–22:00 Uhr</dd></div>
+          <div><dt>Sonntag</dt><dd>Ruhetag</dd></div>
+        </dl>
+          <p>Kartenzahlung, kontaktloses Bezahlen und Apple Pay möglich.</p>
         </div>
       </div>
-
-      <div class="contact-map">
-        <iframe
-          src="https://www.google.com/maps?q=Il+Forno+a+Legna,+Klarastraße+2,+Mainz&output=embed"
-          width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy">
-        </iframe>
-      </div>
-    </div>
-  </section>
-
-  <!-- CTA -->
-  <section class="cta">
-    <div class="container">
-      <h2>Wir freuen uns auf deinen Besuch!</h2>
-      <p>Erlebe echte Holzofenpizza in der Mainzer Altstadt.</p>
-      <a href="menu.html" class="btn primary">Zur Speisekarte</a>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="container footer-content">
-      <p>© <span id="year"></span> Il Forno a Legna – Mainz</p>
-      <p><a href="datenschutz.html">Datenschutz</a> | <a href="impressum.html">Impressum</a></p>
+    </section>
+    <figure class="container contact-photo"><img src="img/fotos_new/2026-11-30 17.15.16.jpg" alt="Eingang der Pizzeria" loading="lazy" decoding="async"></figure>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><a class="footer-brand" href="index.html">Il Forno a Legna</a><p>Klarastraße 2 · 55116 Mainz</p></div>
+      <a href="tel:+4961312113838">06131 2113838</a>
+      <nav aria-label="Rechtliche Informationen"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></nav>
     </div>
   </footer>
 </body>

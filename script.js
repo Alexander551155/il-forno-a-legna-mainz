@@ -1,22 +1,24 @@
-// ===== NAVIGATION =====
-const navToggle = document.getElementById("navToggle");
-const mainNav = document.getElementById("mainNav");
-if (navToggle) {
-  navToggle.addEventListener("click", () => mainNav.classList.toggle("open"));
+const menuButton = document.querySelector(".nav-toggle");
+const navigation = document.getElementById("navigation");
+
+if (menuButton && navigation) {
+  menuButton.hidden = false;
+
+  menuButton.addEventListener("click", () => {
+    const isOpen = menuButton.getAttribute("aria-expanded") === "true";
+    menuButton.setAttribute("aria-expanded", String(!isOpen));
+  });
+
+  navigation.addEventListener("click", (event) => {
+    if (event.target.closest("a")) {
+      menuButton.setAttribute("aria-expanded", "false");
+    }
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && menuButton.getAttribute("aria-expanded") === "true") {
+      menuButton.setAttribute("aria-expanded", "false");
+      menuButton.focus();
+    }
+  });
 }
-
-// ===== FOOTER YEAR =====
-const yearSpan = document.getElementById("year");
-if (yearSpan) yearSpan.textContent = new Date().getFullYear();
-
-// ===== HERO FADE SLIDER =====
-const slides = document.querySelectorAll(".slide");
-let currentSlide = 0;
-const intervalTime = 6000; // 6 Sekunden pro Bild
-
-function nextSlide() {
-  slides[currentSlide].classList.remove("active");
-  currentSlide = (currentSlide + 1) % slides.length;
-  slides[currentSlide].classList.add("active");
-}
-setInterval(nextSlide, intervalTime);

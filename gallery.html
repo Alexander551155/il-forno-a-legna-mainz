@@ -1,60 +1,52 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="de">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Galerie – Il Forno a Legna Mainz</title>
-  <meta name="description" content="Einblicke in unsere Holzofenpizzeria in Mainz – Pizza, Ambiente & Leidenschaft für italienische Küche.">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Galerie · Il Forno a Legna Mainz</title>
+  <meta name="description" content="Fotos aus dem Gastraum und vom Holzofen von Il Forno a Legna in Mainz.">
+  <link rel="icon" href="img/IMG_7108.jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&amp;family=DM+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script defer src="script.js"></script>
 </head>
-
 <body>
-  <!-- Header -->
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
   <header class="site-header">
-    <div class="container nav-container">
-      <a href="index.html" class="logo">Il Forno a Legna</a>
-      <nav id="mainNav" class="main-nav">
-        <a href="index.html">Start</a>
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Il Forno a Legna – Startseite">
+        <img src="img/IMG_7108.jpeg" alt="" width="58" height="36">
+        <span>Il Forno a Legna</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-controls="navigation" aria-expanded="false" hidden>Menü</button>
+      <nav class="navigation" id="navigation" aria-label="Hauptnavigation">
+        <a href="index.html#about">Über uns</a>
         <a href="menu.html">Speisekarte</a>
-        <a href="gallery.html" class="active">Galerie</a>
+        <a href="gallery.html" aria-current="page">Galerie</a>
         <a href="contact.html">Kontakt</a>
       </nav>
-      <button id="navToggle" class="nav-toggle" aria-label="Menü öffnen"><span></span><span></span><span></span></button>
+      <a class="button header-book" href="tel:+4961312113838">Tisch reservieren</a>
     </div>
   </header>
-
-  <!-- Gallery Section -->
-  <section class="gallery-page">
-    <div class="container">
+  <main id="main">
+    <section class="section container subpage">
       <h1>Galerie</h1>
-      <p>Ein kleiner Einblick in unsere Holzofenpizzeria – Atmosphäre, Genuss & italienische Lebensfreude.</p>
-
       <div class="gallery-grid">
-        <img src="assets/10.png" alt="Pizza aus dem Holzofen" loading="lazy">
-        <img src="assets/2.png" alt="Innenraum der Pizzeria" loading="lazy">
-        <img src="assets/3.png" alt="Pizzateig frisch zubereitet" loading="lazy">
-        <img src="assets/4.png" alt="Team bei der Arbeit" loading="lazy">
-        <img src="assets/7.png" alt="Holzofen mit Flamme" loading="lazy">
-        <img src="assets/8.png" alt="Pasta und Wein" loading="lazy">
+        <a href="img/fotos_new/2026-11-30 17.12.51.jpg" aria-label="Gastraum mit Holztischen – Foto öffnen"><img src="img/fotos_new/2026-11-30 17.12.51.jpg" alt="Gastraum mit Holztischen" loading="lazy" decoding="async"></a>
+        <a href="img/fotos_new/2026-11-30 17.14.26.jpg" aria-label="Frisch gebackene Pizza auf einem Tisch im Gastraum – Foto öffnen"><img src="img/fotos_new/2026-11-30 17.14.26.jpg" alt="Frisch gebackene Pizza auf einem Tisch im Gastraum" loading="lazy" decoding="async"></a>
+        <a href="img/fotos_new/2026-11-30 17.15.16.jpg" aria-label="Eingang der Pizzeria – Foto öffnen"><img src="img/fotos_new/2026-11-30 17.15.16.jpg" alt="Eingang der Pizzeria" loading="lazy" decoding="async"></a>
+        <a href="img/fotos_new/2026-11-30 17.15.47.jpg" aria-label="Pizzabäcker bei der Arbeit am Holzofen – Foto öffnen"><img src="img/fotos_new/2026-11-30 17.15.47.jpg" alt="Pizzabäcker bei der Arbeit am Holzofen" loading="lazy" decoding="async"></a>
+        <a href="img/fotos_new/2026-11-30 17.14.46.jpg" aria-label="Il Forno a Legna an der Ecke der Klarastraße – Foto öffnen"><img src="img/fotos_new/2026-11-30 17.14.46.jpg" alt="Il Forno a Legna an der Ecke der Klarastraße" loading="lazy" decoding="async"></a>
       </div>
-    </div>
-  </section>
-
-  <!-- CTA -->
-  <section class="cta">
-    <div class="container">
-      <h2>Besuche uns in der Altstadt Mainz!</h2>
-      <p>Erlebe unsere Holzofenpizza live – reserviere gleich unter <a href="tel:+4961312113838">06131 2113838</a></p>
-      <a href="contact.html" class="btn primary">Kontakt & Route</a>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="container footer-content">
-      <p>© <span id="year"></span> Il Forno a Legna – Mainz</p>
-      <p><a href="datenschutz.html">Datenschutz</a> | <a href="impressum.html">Impressum</a></p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><a class="footer-brand" href="index.html">Il Forno a Legna</a><p>Klarastraße 2 · 55116 Mainz</p></div>
+      <a href="tel:+4961312113838">06131 2113838</a>
+      <nav aria-label="Rechtliche Informationen"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></nav>
     </div>
   </footer>
 </body>

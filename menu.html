@@ -1,82 +1,171 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="de">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Speisekarte – Il Forno a Legna Mainz</title>
-  <meta name="description" content="Unsere Speisekarte – frische Holzofenpizza, Pasta & italienische Spezialitäten.">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Speisekarte · Il Forno a Legna Mainz</title>
+  <meta name="description" content="Die Speisen und Getränke von Il Forno a Legna in Mainz mit Preisen.">
+  <link rel="icon" href="img/IMG_7108.jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&amp;family=DM+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script defer src="script.js"></script>
 </head>
-
 <body>
-  <!-- Header -->
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
   <header class="site-header">
-    <div class="container nav-container">
-      <a href="index.html" class="logo">Il Forno a Legna</a>
-      <nav id="mainNav" class="main-nav">
-        <a href="index.html">Start</a>
-        <a href="menu.html" class="active">Speisekarte</a>
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Il Forno a Legna – Startseite">
+        <img src="img/IMG_7108.jpeg" alt="" width="58" height="36">
+        <span>Il Forno a Legna</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-controls="navigation" aria-expanded="false" hidden>Menü</button>
+      <nav class="navigation" id="navigation" aria-label="Hauptnavigation">
+        <a href="index.html#about">Über uns</a>
+        <a href="menu.html" aria-current="page">Speisekarte</a>
         <a href="gallery.html">Galerie</a>
         <a href="contact.html">Kontakt</a>
       </nav>
-      <button id="navToggle" class="nav-toggle" aria-label="Menü öffnen"><span></span><span></span><span></span></button>
+      <a class="button header-book" href="tel:+4961312113838">Tisch reservieren</a>
     </div>
   </header>
-
-  <!-- Menu Section -->
-  <section class="menu-page">
-    <div class="container">
-      <h1>Unsere Speisekarte</h1>
-      <p>Jede Pizza wird frisch im Holzofen gebacken – mit hochwertigen Zutaten und viel Liebe.  
-         Änderungen oder Wünsche? Kein Problem, sprich uns einfach an!</p>
-
-      <div class="menu-grid">
-        <div class="menu-category">
-          <h2>🍕 Pizza Classica</h2>
-          <ul>
-            <li><strong>Margherita</strong><span>Tomate, Mozzarella, Basilikum</span></li>
-            <li><strong>Salame</strong><span>Tomate, Mozzarella, italienische Salami</span></li>
-            <li><strong>Prosciutto e Funghi</strong><span>Tomate, Mozzarella, Schinken, Champignons</span></li>
-            <li><strong>Quattro Formaggi</strong><span>Vier Käsesorten – cremig & würzig</span></li>
-          </ul>
-        </div>
-
-        <div class="menu-category">
-          <h2>🍝 Pasta & mehr</h2>
-          <ul>
-            <li><strong>Spaghetti Aglio e Olio</strong><span>mit Knoblauch, Olivenöl & Chili</span></li>
-            <li><strong>Lasagna al Forno</strong><span>hausgemacht, überbacken</span></li>
-            <li><strong>Penne Arrabbiata</strong><span>Tomatensauce, Knoblauch, Chili</span></li>
-          </ul>
-        </div>
-
-        <div class="menu-category">
-          <h2>🥗 Antipasti & Salate</h2>
-          <ul>
-            <li><strong>Insalata Mista</strong><span>gemischter Salat mit Hausdressing</span></li>
-            <li><strong>Caprese</strong><span>Mozzarella, Tomaten, Basilikum</span></li>
-            <li><strong>Bruschetta</strong><span>Knuspriges Brot mit Tomaten & Basilikum</span></li>
-          </ul>
-        </div>
+  <main id="main">
+    <div class="container section subpage">
+      <p class="eyebrow">Il Forno a Legna</p>
+      <h1>Speisekarte</h1>
+      <p class="menu-info">Für Allergen- und Zusatzstoffangaben sowie tagesaktuelle Angebote sprich uns gerne an.</p>
+      <div class="menu-columns">
+      <section class="menu-group">
+        <h2>Insalate &amp; Antipasti</h2>
+        <dl class="dish-list">
+          <div><dt>Pizza all’aglio</dt><dd class="price">6,50 €</dd><dd class="dish-description">Pizzabrot mit Knoblauch</dd></div>
+          <div><dt>Caprese</dt><dd class="price">9,00 €</dd><dd class="dish-description">Tomaten, Büffelmozzarella, Basilikum und Olivenöl</dd></div>
+          <div><dt>Insalata di Contorno</dt><dd class="price">4,00 €</dd><dd class="dish-description">Kleiner Beilagensalat</dd></div>
+          <div><dt>Insalata Mista</dt><dd class="price">7,50 €</dd><dd class="dish-description">Gemischter Salat mit Tomaten, Gurken, Oliven, Karotten und Zwiebeln</dd></div>
+          <div><dt>Insalata di Rucola</dt><dd class="price">8,50 €</dd><dd class="dish-description">Rucola, Cherrytomaten und Parmesan</dd></div>
+          <div><dt>Insalata di Tonno</dt><dd class="price">12,50 €</dd><dd class="dish-description">Gemischter Salat mit Oliven, gekochtem Ei und Thunfisch</dd></div>
+          <div><dt>Antipasti Mix (für 2 Personen)</dt><dd class="price">21,90 €</dd><dd class="dish-description">Käse- und Wurstauswahl mit Pizzabrot</dd></div>
+        </dl>
+      </section>
+      <section class="menu-group">
+        <h2>Pizze Rosse</h2>
+        <p>Mit hausgemachter Tomatensauce</p>
+        <dl class="dish-list">
+          <div><dt>Margherita</dt><dd class="price">9,50 €</dd><dd class="dish-description">Fior di Latte, Basilikum und Olivenöl</dd></div>
+          <div><dt>Marinara Napoletana</dt><dd class="price">12,00 €</dd><dd class="dish-description">Knoblauch, Kapern, Oliven, Sardellen, Oregano und Olivenöl</dd></div>
+          <div><dt>La Bufalina</dt><dd class="price">12,50 €</dd><dd class="dish-description">Büffelmozzarella, Basilikum und Olivenöl</dd></div>
+          <div><dt>Salame Napoli (dolce oder piccante)</dt><dd class="price">11,00 €</dd><dd class="dish-description">Fior di Latte und milde oder pikante Salami</dd></div>
+          <div><dt>La Dolce Piccante</dt><dd class="price">16,00 €</dd><dd class="dish-description">’Nduja, Honig, pikante Salami und Burrata</dd></div>
+          <div><dt>Salsiccia e Cipolla</dt><dd class="price">13,00 €</dd><dd class="dish-description">Fior di Latte, Salsiccia und Zwiebeln</dd></div>
+          <div><dt>Prosciutto e Funghi</dt><dd class="price">12,00 €</dd><dd class="dish-description">Fior di Latte, Kochschinken und frische Champignons</dd></div>
+          <div><dt>Funghi e Carciofi</dt><dd class="price">11,50 €</dd><dd class="dish-description">Fior di Latte, frische Champignons und Artischocken</dd></div>
+          <div><dt>Tonno e Cipolla</dt><dd class="price">13,00 €</dd><dd class="dish-description">Fior di Latte, Thunfisch und rote Zwiebeln</dd></div>
+          <div><dt>Diavola</dt><dd class="price">12,50 €</dd><dd class="dish-description">Fior di Latte, pikante Salami, rote Zwiebeln und scharfes Olivenöl</dd></div>
+          <div><dt>Pizza Saporita</dt><dd class="price">13,00 €</dd><dd class="dish-description">Geräucherter Scamorza, Paprika, Gorgonzola, Oliven, Pfeffer und natives Olivenöl extra</dd></div>
+          <div><dt>Mediterranea</dt><dd class="price">13,50 €</dd><dd class="dish-description">Champignons, Oliven, rote Zwiebeln, Cherrytomaten, Kapern und Oregano</dd></div>
+        </dl>
+      </section>
+      <section class="menu-group">
+        <h2>Pizze Bianche</h2>
+        <p>Ohne Tomatensauce</p>
+        <dl class="dish-list">
+          <div><dt>Mortadella e Pistacchi</dt><dd class="price">17,50 €</dd><dd class="dish-description">Parmesan, Fior di Latte, Mortadella, Burrata, Pesto und Pistazien</dd></div>
+          <div><dt>Rucola e Crudo</dt><dd class="price">14,50 €</dd><dd class="dish-description">Fior di Latte, Rucola, Rohschinken, Parmesan und Cherrytomaten</dd></div>
+          <div><dt>Vegetariana</dt><dd class="price">13,00 €</dd><dd class="dish-description">Parmesan, Fior di Latte, Zucchini, Champignons und Paprika</dd></div>
+          <div><dt>Quattro Formaggi</dt><dd class="price">13,00 €</dd><dd class="dish-description">Parmesan, Fior di Latte, Gorgonzola Piccante und geräucherter Scamorza</dd></div>
+          <div><dt>’Nduja e Bufala</dt><dd class="price">13,00 €</dd><dd class="dish-description">Parmesan, Büffelmozzarella und ’Nduja</dd></div>
+        </dl>
+      </section>
+      <section class="menu-group">
+        <h2>Dessert</h2>
+        <dl class="dish-list">
+          <div><dt>Tiramisù</dt><dd class="price">5,50 €</dd></div>
+        </dl>
+      </section>
+      <section class="menu-group">
+        <h2>Extra Pizzabelag</h2>
+        <dl class="dish-list">
+          <div><dt>Knoblauch oder scharfes Öl</dt><dd class="price">0,50 €</dd></div>
+          <div><dt>Zucchini, Paprika, rote Zwiebeln, Champignons, Oliven, Artischocken oder Kapern</dt><dd class="price">1,00 €</dd></div>
+          <div><dt>Mozzarella, Rucola, Cherrytomaten, Sardellen oder Salame Napoli (mild oder pikant)</dt><dd class="price">1,50 €</dd></div>
+          <div><dt>Parmesan, Gorgonzola oder geräucherter Scamorza</dt><dd class="price">2,00 €</dd></div>
+          <div><dt>Parmaschinken, ’Nduja oder Thunfisch</dt><dd class="price">2,50 €</dd></div>
+          <div><dt>Mortadella oder frische Salsiccia</dt><dd class="price">3,00 €</dd></div>
+          <div><dt>Burrata oder Büffelmozzarella</dt><dd class="price">4,00 €</dd></div>
+        </dl>
+      </section>
+      <section class="menu-group">
+        <h2>Softdrinks</h2>
+        <dl class="dish-list">
+          <div><dt>Coca-Cola, Coca-Cola Zero, Fanta, Sprite oder Mezzo-Mix</dt><dd class="price">je 4,00 €</dd></div>
+          <div><dt>Eistee Pfirsich oder Zitrone</dt><dd class="price">je 4,00 €</dd></div>
+          <div><dt>Apfel- oder Johannisbeerschorle</dt><dd class="price">je 4,00 €</dd></div>
+          <div><dt>Wasser (medium oder still), 0,25 l</dt><dd class="price">2,90 €</dd></div>
+          <div><dt>Wasser (medium oder still), 0,75 l</dt><dd class="price">5,90 €</dd></div>
+        </dl>
+      </section>
+      <section class="menu-group">
+        <h2>Heißgetränke</h2>
+        <dl class="dish-list">
+          <div><dt>Espresso</dt><dd class="price">2,50 €</dd></div>
+          <div><dt>Doppelter Espresso</dt><dd class="price">3,50 €</dd></div>
+          <div><dt>Kaffee Creme</dt><dd class="price">3,00 €</dd></div>
+          <div><dt>Cappuccino</dt><dd class="price">3,50 €</dd></div>
+          <div><dt>Heiße Schokolade</dt><dd class="price">3,50 €</dd></div>
+          <div><dt>Espresso Freddo</dt><dd class="price">4,00 €</dd></div>
+          <div><dt>Cappuccino Freddo</dt><dd class="price">4,50 €</dd></div>
+          <div><dt>Nescafé Frappé</dt><dd class="price">4,50 €</dd></div>
+          <div><dt>Tee</dt><dd class="price">2,90 €</dd><dd class="dish-description">Schwarz, grün, Kamille oder Minze</dd></div>
+        </dl>
+      </section>
+      <section class="menu-group">
+        <h2>Aperitifs</h2>
+        <dl class="dish-list">
+          <div><dt>Aperol Spritz</dt><dd class="price">7,00 €</dd></div>
+          <div><dt>Campari Spritz</dt><dd class="price">7,00 €</dd></div>
+          <div><dt>Limoncello Spritz</dt><dd class="price">7,00 €</dd></div>
+          <div><dt>Sarti Spritz</dt><dd class="price">7,00 €</dd></div>
+          <div><dt>Weinschorle (weiß oder rosé), 0,2 l</dt><dd class="price">4,50 €</dd></div>
+        </dl>
+      </section>
+      <section class="menu-group">
+        <h2>Wein</h2>
+        <dl class="dish-list">
+          <div><dt>Grauburgunder (Pinot Grigio), 0,2 l / 0,75 l</dt><dd class="price">6,00 € / 21,00 €</dd></div>
+          <div><dt>Weißburgunder, 0,2 l / 0,75 l</dt><dd class="price">5,50 € / 19,00 €</dd></div>
+          <div><dt>Chardonnay, 0,2 l / 0,75 l</dt><dd class="price">5,50 € / 19,00 €</dd></div>
+          <div><dt>Riesling, 0,2 l</dt><dd class="price">5,50 €</dd></div>
+          <div><dt>Nero d’Avola, 0,2 l</dt><dd class="price">5,50 €</dd></div>
+          <div><dt>Merlot, 0,2 l</dt><dd class="price">5,50 €</dd></div>
+          <div><dt>Primitivo, 0,2 l / 0,75 l</dt><dd class="price">6,00 € / 21,00 €</dd></div>
+          <div><dt>Rosalinde Rosé, 0,2 l / 0,75 l</dt><dd class="price">6,00 € / 21,00 €</dd></div>
+        </dl>
+      </section>
+      <section class="menu-group">
+        <h2>Bier</h2>
+        <dl class="dish-list">
+          <div><dt>Bitburger Premium Pils, 0,33 l</dt><dd class="price">3,50 €</dd></div>
+          <div><dt>Bitburger 0,0 % Herb Pils, 0,33 l</dt><dd class="price">3,50 €</dd></div>
+          <div><dt>Benediktiner Hell, 0,33 l</dt><dd class="price">3,80 €</dd></div>
+          <div><dt>Benediktiner Weißbier naturtrüb oder alkoholfrei, 0,50 l</dt><dd class="price">je 5,00 €</dd></div>
+          <div><dt>Birra Moretti oder Birra Moretti Lemon, 0,33 l</dt><dd class="price">je 4,00 €</dd></div>
+        </dl>
+      </section>
+      <section class="menu-group">
+        <h2>Digestifs</h2>
+        <dl class="dish-list">
+          <div><dt>Limoncello, Averna, Ramazzotti, Grappa oder Sambuca, 4 cl</dt><dd class="price">je 3,50 €</dd></div>
+        </dl>
+      </section>
       </div>
     </div>
-  </section>
-
-  <!-- CTA -->
-  <section class="cta">
-    <div class="container">
-      <h2>Buon Appetito!</h2>
-      <p>Alle Gerichte auch zum Mitnehmen. Bestelle telefonisch unter <a href="tel:+4961312113838">06131 2113838</a></p>
-      <a href="contact.html" class="btn primary">Kontakt & Reservierung</a>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="container footer-content">
-      <p>© <span id="year"></span> Il Forno a Legna – Mainz</p>
-      <p><a href="datenschutz.html">Datenschutz</a> | <a href="impressum.html">Impressum</a></p>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><a class="footer-brand" href="index.html">Il Forno a Legna</a><p>Klarastraße 2 · 55116 Mainz</p></div>
+      <a href="tel:+4961312113838">06131 2113838</a>
+      <nav aria-label="Rechtliche Informationen"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></nav>
     </div>
   </footer>
 </body>
