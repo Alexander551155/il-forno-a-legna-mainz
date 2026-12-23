@@ -226,6 +226,13 @@ p { margin: 0.85rem 0 0; }
 }
 .menu-nav p { font-weight: 700; }
 .menu-nav p:first-child { margin: 0 0 0.65rem; }
+.menu-drinks-link {
+  width: 100%;
+  min-height: 52px;
+  margin-top: 0.85rem;
+  border-radius: 7px;
+  text-align: center;
+}
 .menu-links {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
