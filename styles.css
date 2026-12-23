@@ -167,9 +167,28 @@ p { margin: 0.85rem 0 0; }
 .hours { margin: 1rem 0; }
 .hours div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.25rem 1rem; padding: 0.7rem 0; border-bottom: 1px solid var(--line); }
 .hours dd { margin: 0; font-weight: 700; }
-.review-strip { padding-block: 2rem; }
-.review-strip .section-heading { margin-bottom: 0; align-items: center; }
-.review-strip h2 { font-size: clamp(2rem, 4vw, 2.85rem); }
+.review-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem 2rem;
+  margin-top: clamp(2rem, 5vw, 4rem);
+  padding: clamp(1.25rem, 5vw, 3.5rem);
+  border-radius: 12px;
+  background: var(--wine-dark);
+  color: var(--paper);
+}
+.review-intro { flex: 1 1 22rem; min-width: 0; }
+.review-intro p { max-width: 46ch; }
+.review-strip .review-button {
+  max-width: 100%;
+  background: var(--gold);
+  color: var(--ink);
+  text-align: center;
+}
+.review-strip .review-button:hover { background: #ffdbb1; }
+.review-strip .review-button:focus-visible { outline-color: var(--gold); }
 .site-footer { padding-block: 2.5rem; background: #261810; color: #fff8ed; }
 .footer-inner, .footer-inner nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem 2rem; }
 .footer-inner p { margin: 0.25rem 0 0; }
