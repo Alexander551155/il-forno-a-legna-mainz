@@ -263,6 +263,22 @@ p { margin: 0.85rem 0 0; }
   border-top: 2px solid var(--wine);
 }
 .menu-group h2 { font-size: clamp(2rem, 3vw, 2.75rem); }
+.menu-special-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.65rem;
+  color: var(--wine-dark);
+  overflow-wrap: anywhere;
+}
+.menu-new {
+  padding: 0.25rem 0.45rem;
+  border-radius: 4px;
+  background: var(--wine);
+  color: var(--paper);
+  font: 700 0.875rem/1.1 "DM Sans", system-ui, sans-serif;
+  text-transform: uppercase;
+}
 .menu-group > p { color: var(--muted); }
 .dish-list { margin: 0.7rem 0 0; }
 .dish-list > div { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0.15rem 0.8rem; padding: 0.6rem 0; }
