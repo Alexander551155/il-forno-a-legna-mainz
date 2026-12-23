@@ -34,18 +34,20 @@
     <div class="container section subpage">
       <p class="eyebrow">Il Forno a Legna</p>
       <h1>Speise- &amp; Getränkekarte</h1>
-      <nav class="menu-links" aria-label="Kategorien der Speisekarte">
-        <a class="text-link" href="#insalate-antipasti">Insalate &amp; Antipasti</a>
-        <a class="text-link" href="#pizze-rosse">Pizze Rosse</a>
-        <a class="text-link" href="#pizze-bianche">Pizze Bianche</a>
-        <a class="text-link" href="#spezielle-pizzen">Spezielle Pizzen</a>
-        <a class="text-link" href="#pasta-spezialitaeten">Pasta-Spezialitäten</a>
-        <a class="text-link" href="#dessert">Dessert</a>
-        <a class="text-link" href="#extra-pizzabelag">Extra Pizzabelag</a>
-        <a class="text-link" href="#getraenke">Zur Getränkekarte</a>
+      <nav class="menu-nav" aria-label="Kategorien der Speise- und Getränkekarte">
+        <p>Speisen</p>
+        <div class="menu-links">
+          <a href="#insalate-antipasti">Insalate &amp; Antipasti</a>
+          <a href="#pizze-rosse">Pizze Rosse</a>
+          <a href="#pizze-bianche">Pizze Bianche</a>
+          <a href="#spezielle-pizzen">Spezielle Pizzen</a>
+          <a href="#pasta-spezialitaeten">Pasta-Spezialitäten</a>
+          <a href="#dessert">Dessert</a>
+        </div>
+        <p><a class="text-link" href="#getraenke">Zur Getränkekarte</a></p>
       </nav>
       <p class="menu-info">Für Allergen- und Zusatzstoffangaben sowie tagesaktuelle Angebote sprich uns gerne an.</p>
-      <div class="menu-columns">
+      <div class="menu-groups">
       <section class="menu-group" id="insalate-antipasti">
         <h2>Insalate &amp; Antipasti</h2>
         <dl class="dish-list">
@@ -116,22 +118,10 @@
           <div><dt>Tiramisù</dt><dd class="price">5,50 €</dd></div>
         </dl>
       </section>
-      <section class="menu-group" id="extra-pizzabelag">
-        <h2>Extra Pizzabelag</h2>
-        <dl class="dish-list">
-          <div><dt>Knoblauch oder scharfes Öl</dt><dd class="price">0,50 €</dd></div>
-          <div><dt>Zucchini, Paprika, rote Zwiebeln, Champignons, Oliven, Artischocken oder Kapern</dt><dd class="price">1,50 €</dd></div>
-          <div><dt>Mozzarella, Rucola, Cherrytomaten, Sardellen, Salame Napoli (mild oder pikant) oder Tomatensauce</dt><dd class="price">1,50 €</dd></div>
-          <div><dt>Parmesan, Gorgonzola oder geräucherter Scamorza</dt><dd class="price">2,00 €</dd></div>
-          <div><dt>Parmaschinken, ’Nduja oder Thunfisch</dt><dd class="price">2,50 €</dd></div>
-          <div><dt>Mortadella oder frische Salsiccia</dt><dd class="price">3,00 €</dd></div>
-          <div><dt>Burrata oder Büffelmozzarella</dt><dd class="price">4,50 €</dd></div>
-        </dl>
-      </section>
       </div>
-      <h2 id="getraenke">Getränkekarte</h2>
-      <div class="menu-columns">
-      <section class="menu-group">
+      <h2 class="menu-heading" id="getraenke">Getränkekarte</h2>
+      <div class="menu-groups">
+      <section class="menu-group" id="softdrinks">
         <h2>Softdrinks</h2>
         <dl class="dish-list">
           <div><dt>Coca-Cola, Coca-Cola Zero, Fanta, Sprite oder Mezzo-Mix</dt><dd class="price">je 4,00 €</dd></div>
@@ -141,7 +131,7 @@
           <div><dt>Wasser (medium oder still), 0,75 l</dt><dd class="price">5,90 €</dd></div>
         </dl>
       </section>
-      <section class="menu-group">
+      <section class="menu-group" id="heissgetraenke">
         <h2>Heißgetränke</h2>
         <dl class="dish-list">
           <div><dt>Espresso</dt><dd class="price">2,50 €</dd></div>
@@ -155,7 +145,7 @@
           <div><dt>Tee</dt><dd class="price">2,90 €</dd><dd class="dish-description">Schwarz, grün, Kamille oder Minze</dd></div>
         </dl>
       </section>
-      <section class="menu-group">
+      <section class="menu-group" id="aperitifs">
         <h2>Aperitifs</h2>
         <dl class="dish-list">
           <div><dt>Aperol Spritz</dt><dd class="price">7,00 €</dd></div>
@@ -165,7 +155,7 @@
           <div><dt>Weinschorle (weiß oder rosé), 0,2 l</dt><dd class="price">4,50 €</dd></div>
         </dl>
       </section>
-      <section class="menu-group">
+      <section class="menu-group" id="weisswein">
         <h2>Weißwein</h2>
         <dl class="dish-list">
           <div><dt>Grauburgunder (Pinot Grigio)</dt><dd class="price">0,2 l · 6,00 €<br>0,75 l · 21,00 €</dd></div>
@@ -174,7 +164,7 @@
           <div><dt>Riesling</dt><dd class="price">0,2 l · 6,00 €</dd></div>
         </dl>
       </section>
-      <section class="menu-group">
+      <section class="menu-group" id="rotwein">
         <h2>Rotwein</h2>
         <dl class="dish-list">
           <div><dt>Nero d’Avola</dt><dd class="price">0,2 l · 6,00 €<br>1,0 l · 24,90 €</dd></div>
@@ -182,13 +172,13 @@
           <div><dt>Primitivo</dt><dd class="price">0,2 l · 6,00 €<br>1,0 l · 24,90 €</dd></div>
         </dl>
       </section>
-      <section class="menu-group">
+      <section class="menu-group" id="rose">
         <h2>Rosé</h2>
         <dl class="dish-list">
           <div><dt>Rosalinde</dt><dd class="price">0,2 l · 6,00 €<br>0,75 l · 21,00 €</dd></div>
         </dl>
       </section>
-      <section class="menu-group">
+      <section class="menu-group" id="bier">
         <h2>Bier</h2>
         <dl class="dish-list">
           <div><dt>Bitburger Premium Pils, 0,33 l</dt><dd class="price">4,00 €</dd></div>
@@ -201,7 +191,7 @@
           <div><dt>Birra Moretti, 0,33 l</dt><dd class="price">4,00 €</dd></div>
         </dl>
       </section>
-      <section class="menu-group">
+      <section class="menu-group" id="digestifs">
         <h2>Digestifs</h2>
         <dl class="dish-list">
           <div><dt>Limoncello, Averna, Ramazzotti, Grappa oder Sambuca</dt><dd class="price">je 3,50 €</dd></div>
